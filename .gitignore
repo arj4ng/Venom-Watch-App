@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Build output
+bin/
+
+# Local temporary backups/logs
+*.log
+*.tmp
+*.bak
