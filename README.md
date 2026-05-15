@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/app-icon.png" alt="Venom Watch App Icon" width="120" />
+  <img src="docs/assets/app-icon.png" alt="Venom Watch App Icon" width="72" />
   <h1>Venom Watch App</h1>
   <p><b>An analog-style e-bike dashboard for Garmin fēnix 5</b></p>
   <p>
